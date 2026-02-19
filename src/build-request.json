@@ -1,0 +1,230 @@
+{
+  "kind": "build_request",
+  "title": "Create renewable energy educational website",
+  "projectName": "Renewable Energy Hub",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a homepage with a navigation bar linking to Solar Heating Systems, Solar Cells, Hydropower, and Wind Power sections. Include a clear definition of renewable energy and an explanation of why renewable energy is important for the environment and future generations. Use simple, professional language suitable for high school students.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Define Renewable Energy clearly.",
+          "Explain why renewable energy is important for the environment and future generations."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Homepage displays a navigation bar with links to all four energy source pages",
+        "Homepage contains a clear definition of renewable energy",
+        "Homepage explains the environmental importance and impact on future generations",
+        "Language is appropriate for high school students"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Create a Solar Heating Systems page containing: (1) a clear definition, (2) a step-by-step numbered explanation of how it works, (3) exactly 4 advantages listed, (4) exactly 4 disadvantages listed, and (5) a vertical column bar chart comparing the 4 advantages and 4 disadvantages.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Solar Heating Systems",
+          "For EACH Energy Source Include: 1. Definition",
+          "2. How It Works",
+          "3. Advantages - List exactly 4 advantages.",
+          "4. Disadvantages - List exactly 4 disadvantages.",
+          "5. Column Chart - Generate a vertical column bar chart comparing the 4 advantages and 4 disadvantages."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Page displays a clear definition of solar heating systems",
+        "How it works section is presented in numbered step-by-step format",
+        "Exactly 4 advantages are listed",
+        "Exactly 4 disadvantages are listed",
+        "Vertical column bar chart visualizes the comparison of advantages vs disadvantages"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create a Solar Cells (Photovoltaic Cells) page containing: (1) a clear definition, (2) a step-by-step numbered explanation of how it works, (3) exactly 4 advantages listed, (4) exactly 4 disadvantages listed, and (5) a vertical column bar chart comparing the 4 advantages and 4 disadvantages.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Solar Cells (Photovoltaic Cells)",
+          "For EACH Energy Source Include: 1. Definition",
+          "2. How It Works",
+          "3. Advantages - List exactly 4 advantages.",
+          "4. Disadvantages - List exactly 4 disadvantages.",
+          "5. Column Chart - Generate a vertical column bar chart comparing the 4 advantages and 4 disadvantages."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Page displays a clear definition of solar cells (photovoltaic cells)",
+        "How it works section is presented in numbered step-by-step format",
+        "Exactly 4 advantages are listed",
+        "Exactly 4 disadvantages are listed",
+        "Vertical column bar chart visualizes the comparison of advantages vs disadvantages"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Create a Hydropower page containing: (1) a clear definition, (2) a step-by-step numbered explanation of how it works, (3) exactly 4 advantages listed, (4) exactly 4 disadvantages listed, and (5) a vertical column bar chart comparing the 4 advantages and 4 disadvantages.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Hydropower",
+          "For EACH Energy Source Include: 1. Definition",
+          "2. How It Works",
+          "3. Advantages - List exactly 4 advantages.",
+          "4. Disadvantages - List exactly 4 disadvantages.",
+          "5. Column Chart - Generate a vertical column bar chart comparing the 4 advantages and 4 disadvantages."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Page displays a clear definition of hydropower",
+        "How it works section is presented in numbered step-by-step format",
+        "Exactly 4 advantages are listed",
+        "Exactly 4 disadvantages are listed",
+        "Vertical column bar chart visualizes the comparison of advantages vs disadvantages"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Create a Wind Power page containing: (1) a clear definition, (2) a step-by-step numbered explanation of how it works, (3) exactly 4 advantages listed, (4) exactly 4 disadvantages listed, and (5) a vertical column bar chart comparing the 4 advantages and 4 disadvantages.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Wind Power",
+          "For EACH Energy Source Include: 1. Definition",
+          "2. How It Works",
+          "3. Advantages - List exactly 4 advantages.",
+          "4. Disadvantages - List exactly 4 disadvantages.",
+          "5. Column Chart - Generate a vertical column bar chart comparing the 4 advantages and 4 disadvantages."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Page displays a clear definition of wind power",
+        "How it works section is presented in numbered step-by-step format",
+        "Exactly 4 advantages are listed",
+        "Exactly 4 disadvantages are listed",
+        "Vertical column bar chart visualizes the comparison of advantages vs disadvantages"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Create a Comparison section with a table comparing all four energy sources (Solar Heating Systems, Solar Cells, Hydropower, Wind Power). Include a dashboard with column charts comparing overall benefits and drawbacks across all energy sources.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Comparison Section - Create a comparison table of all four energy sources.",
+          "Add a dashboard with column charts comparing overall benefits and drawbacks."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Comparison table displays all four energy sources with key metrics",
+        "Dashboard includes column charts showing benefits comparison",
+        "Dashboard includes column charts showing drawbacks comparison",
+        "Data is presented clearly for easy comparison"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Create a Conclusion section that provides a conclusion about the future of renewable energy and explains which energy source is most sustainable and why.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Final Section - Provide a conclusion about the future of renewable energy.",
+          "Explain which energy source is most sustainable and why."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Section contains a thoughtful conclusion about renewable energy's future",
+        "Section identifies the most sustainable energy source with clear reasoning",
+        "Content is appropriate for high school student comprehension"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Apply a clean, eco-friendly design theme using green and blue colors throughout the website. Ensure the design is visually appealing with clear section headings, well-organized content blocks, and professional styling suitable for an educational website.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "The website must have a clean, eco-friendly green and blue design with a navigation bar and clear section headings.",
+          "Make the website visually appealing, structured with headings, charts, tables, and organized content blocks."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Primary color palette uses green and blue tones",
+        "Design aesthetic is clean and professional",
+        "All sections have clear, readable headings",
+        "Content is organized in visually distinct blocks",
+        "Overall appearance is cohesive and eco-friendly themed"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Render generated images as static assets in frontend/public/assets/generated for any visual elements needed to enhance the educational content (renewable energy illustrations, icons for each energy type, environmental imagery).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Generated images are stored in frontend/public/assets/generated",
+        "Images are properly displayed in their respective sections",
+        "Images enhance the educational content and support the eco-friendly theme"
+      ]
+    }
+  ],
+  "constraints": [
+    "Use exactly 4 advantages and 4 disadvantages for each energy source",
+    "All charts must be vertical column bar charts",
+    "Language must be simple and professional, suitable for high school students",
+    "Design must use green and blue color scheme"
+  ],
+  "nonGoals": [
+    "Advanced scientific calculations or formulas",
+    "User authentication or personalization",
+    "Interactive energy calculators",
+    "Real-time energy data integration",
+    "Video content or animations beyond static charts"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Hero banner showing renewable energy landscape with wind turbines, solar panels, and hydroelectric dam in eco-friendly green and blue tones (hero-renewable.dim_1200x400.png)",
+      "Solar heating system diagram illustration showing collectors and water heating process (solar-heating-diagram.dim_600x400.png)",
+      "Photovoltaic cell diagram showing sunlight conversion to electricity (solar-cell-diagram.dim_600x400.png)",
+      "Hydropower dam illustration showing water flow and turbine system (hydropower-diagram.dim_600x400.png)",
+      "Wind turbine illustration showing blade rotation and electricity generation (wind-power-diagram.dim_600x400.png)",
+      "Sun icon in warm yellow and orange tones (icon-sun.dim_128x128.png)",
+      "Water droplet icon in blue tones (icon-water.dim_128x128.png)",
+      "Wind icon with flowing lines in light blue (icon-wind.dim_128x128.png)",
+      "Leaf icon representing sustainability in green (icon-leaf.dim_128x128.png)"
+    ],
+    "edits": []
+  }
+}

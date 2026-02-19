@@ -1,0 +1,178 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-homepage-with-a-navigation-bar-linking-to-solar-heating-systems-solar-cells-hydropower-and-wind-power-sections-include-a-clear-definition-of-renewable-energy-and-an-explanation-of-why-renewable-energy-is-important-for-the-environment-and-future-generations-use-simple-professional-language-suitable-for-high-school-students",
+      "featureTitle": "Create a homepage with a navigation bar linking to Solar Heating Systems, Solar Cells, Hydropower, and Wind Power sections. Include a clear definition of renewable energy and an explanation of why renewable energy is important for the environment and future generations. Use simple, professional language suitable for high school students.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Navigation.tsx",
+        "frontend/src/pages/HomePage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-solar-heating-systems-page-containing-1-a-clear-definition-2-a-step-by-step-numbered-explanation-of-how-it-works-3-exactly-4-advantages-listed-4-exactly-4-disadvantages-listed-and-5-a-vertical-column-bar-chart-comparing-the-4-advantages-and-4-disadvantages",
+      "featureTitle": "Create a Solar Heating Systems page containing: (1) a clear definition, (2) a step-by-step numbered explanation of how it works, (3) exactly 4 advantages listed, (4) exactly 4 disadvantages listed, and (5) a vertical column bar chart comparing the 4 advantages and 4 disadvantages.",
+      "files": [
+        "frontend/src/components/EnergyChart.tsx",
+        "frontend/src/pages/SolarHeatingPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-solar-cells-photovoltaic-cells-page-containing-1-a-clear-definition-2-a-step-by-step-numbered-explanation-of-how-it-works-3-exactly-4-advantages-listed-4-exactly-4-disadvantages-listed-and-5-a-vertical-column-bar-chart-comparing-the-4-advantages-and-4-disadvantages",
+      "featureTitle": "Create a Solar Cells (Photovoltaic Cells) page containing: (1) a clear definition, (2) a step-by-step numbered explanation of how it works, (3) exactly 4 advantages listed, (4) exactly 4 disadvantages listed, and (5) a vertical column bar chart comparing the 4 advantages and 4 disadvantages.",
+      "files": [
+        "frontend/src/pages/SolarCellsPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-hydropower-page-containing-1-a-clear-definition-2-a-step-by-step-numbered-explanation-of-how-it-works-3-exactly-4-advantages-listed-4-exactly-4-disadvantages-listed-and-5-a-vertical-column-bar-chart-comparing-the-4-advantages-and-4-disadvantages",
+      "featureTitle": "Create a Hydropower page containing: (1) a clear definition, (2) a step-by-step numbered explanation of how it works, (3) exactly 4 advantages listed, (4) exactly 4 disadvantages listed, and (5) a vertical column bar chart comparing the 4 advantages and 4 disadvantages.",
+      "files": [
+        "frontend/src/pages/HydropowerPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-wind-power-page-containing-1-a-clear-definition-2-a-step-by-step-numbered-explanation-of-how-it-works-3-exactly-4-advantages-listed-4-exactly-4-disadvantages-listed-and-5-a-vertical-column-bar-chart-comparing-the-4-advantages-and-4-disadvantages",
+      "featureTitle": "Create a Wind Power page containing: (1) a clear definition, (2) a step-by-step numbered explanation of how it works, (3) exactly 4 advantages listed, (4) exactly 4 disadvantages listed, and (5) a vertical column bar chart comparing the 4 advantages and 4 disadvantages.",
+      "files": [
+        "frontend/src/pages/WindPowerPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-comparison-section-with-a-table-comparing-all-four-energy-sources-solar-heating-systems-solar-cells-hydropower-wind-power-include-a-dashboard-with-column-charts-comparing-overall-benefits-and-drawbacks-across-all-energy-sources",
+      "featureTitle": "Create a Comparison section with a table comparing all four energy sources (Solar Heating Systems, Solar Cells, Hydropower, Wind Power). Include a dashboard with column charts comparing overall benefits and drawbacks across all energy sources.",
+      "files": [
+        "frontend/src/components/ComparisonTable.tsx",
+        "frontend/src/pages/ComparisonPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-conclusion-section-that-provides-a-conclusion-about-the-future-of-renewable-energy-and-explains-which-energy-source-is-most-sustainable-and-why",
+      "featureTitle": "Create a Conclusion section that provides a conclusion about the future of renewable energy and explains which energy source is most sustainable and why.",
+      "files": [
+        "frontend/src/pages/ConclusionPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-a-clean-eco-friendly-design-theme-using-green-and-blue-colors-throughout-the-website-ensure-the-design-is-visually-appealing-with-clear-section-headings-well-organized-content-blocks-and-professional-styling-suitable-for-an-educational-website",
+      "featureTitle": "Apply a clean, eco-friendly design theme using green and blue colors throughout the website. Ensure the design is visually appealing with clear section headings, well-organized content blocks, and professional styling suitable for an educational website.",
+      "files": [
+        "frontend/src/components/Layout.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-render-generated-images-as-static-assets-in-frontend-public-assets-generated-for-any-visual-elements-needed-to-enhance-the-educational-content-renewable-energy-illustrations-icons-for-each-energy-type-environmental-imagery",
+      "featureTitle": "Render generated images as static assets in frontend/public/assets/generated for any visual elements needed to enhance the educational content (renewable energy illustrations, icons for each energy type, environmental imagery).",
+      "files": [
+        "frontend/src/pages/ConclusionPage.tsx",
+        "frontend/src/pages/HomePage.tsx",
+        "frontend/src/pages/HydropowerPage.tsx",
+        "frontend/src/pages/SolarCellsPage.tsx",
+        "frontend/src/pages/SolarHeatingPage.tsx",
+        "frontend/src/pages/WindPowerPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
